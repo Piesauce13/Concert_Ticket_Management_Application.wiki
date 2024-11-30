@@ -1,4 +1,4 @@
-# **Dontrey Concert Ticket Management Application**
+# **🎟️Dontrey Concert Ticket Management Application🎵**
 
 ## ⚙️Prerequisites
 Before you begin, ensure you have the following software installed on your machine:
