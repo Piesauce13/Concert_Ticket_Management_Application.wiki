@@ -72,6 +72,14 @@ CREATE TABLE membership (
 );
 ```
 * Run the script to create the csa database and its tables.
+
+### 3. Add Concerts
+* Log in as admin to add concerts to database
+* The maximum concerts that can be added is 3, and each concert can have up to 3 dates each
+* Enter concert name and date
+* Then upload a concert poster through the concert1 button that will be displayed with the first concert name added
+* Thus uploading through the concert2 and concert3 poster will correspond with the next two concerts as well
+
 ## Usage and Features
 Once the application is running, you can start using it to manage concerts and tickets.
 * Set up admin and staff accounts
