@@ -105,3 +105,77 @@ Once the application is running, you can start using it to manage concerts and t
 **If you encounter any issues or have any questions, feel free to open an issue in the repository.**
 
 **Happy coding!**
+
+# **Documentation**
+
+## **1. Title** 
+Dontrey Concert Ticket Management Application
+
+## **2. Issue**
+* This project started from a scenario where a small concert venue called Dontrey Concert Hall wanted to transition ticket management from paper records to a computer-based solution. 
+* Because of the small customer size and technical limits, they could not afford an online ticket booking service. 
+* Thus, they decided to create their own offline application with an easy and convenient GUI to streamline counter ticket purchase or phone and message-based bookings. 
+* This application can be modified to fit other concert halls as well.
+
+## **3. Current progress (PDLC)**
+
+### 1. Analyzing
+carefully planned out the limitation and characteristics of the scenario and what features are needed to make a functioning concert ticket management system.
+
+### 2. Designing
+designed user-friendly interface of each page through Figma and used Tkinter-Designer to convert the GUI to python code. This also come with setbacks to conform with its requirements.
+
+### 3. Coding
+* write functions to manage and navigate tkinter canvases
+* modifying the tkinter code
+* creating functions for the different features that are called when each button is pressed
+* using try and except for error handling, especially when fetching and inputting data between database
+
+### 4. Debugging
+run the application and test out scenarios where error occur and fix it. Mostly problems with data transfer or syntax and functions mistakes
+
+### 5. Testing
+test it out by downloading from git-hub on another desktop to test out the features and it all worked great.
+
+## 4. Project Functions/Features 
+The project includes 4 files:
+1. Main.py: Run to use the application. It includes setting up the tkinter window and display the first page.
+2. Credentials.py: functions to store passwords to mysql database and admin/staff accounts so other users can easily personalize.
+3. Navigation.py: functions to switch between canvases
+4. Pages.py: Include all the functions that describe all the features in each page. Each page is represented with a function that then include its tkinter GUI code and functions that dictates what will happen when each button is clicked.
+  
+Once the application is open, users can log in as admin or staff which have different functionality
+
+### As admin
+* Add and Remove concerts (name and date) from the database
+* Upload Concert Poster
+
+### As staff
+* Make ticket purchase by selecting concert name, concert date, seat section, fill in customer name and phone number, and save receipt ticket
+* Register membership for customers that will get 10% discount for purchase
+* Search for past ticket receipts
+
+## 5. Expected No. of Pages
+* Start page 
+* Login page
+* Staff homepage
+* Admin page
+* Concert date page
+* Seat section page
+* Customer details page
+* Ticket receipt page
+* Member registration page
+* Search past tickets page
+
+## 6. Database applied 
+Uses mysql server and workbench to manage records in three tables (Customers, Concerts, Membership)
+
+## 7. Project:
+
+GitHub Download: 
+
+Zip file:
+
+Slide Presentation:
+
+
