@@ -3,21 +3,36 @@
 ## Prerequisites
 Before you begin, ensure you have the following software installed on your machine:
 
+### Applications
 * Python 3.x
 * MySQL Server
 * MySQL Workbench
 
+### Packages
+pathlib
+pymysql.cursors
+re
+tkinter
+PIL
+
 ## Setup Instructions
 ### 1. Configure Database Credentials
-First, update the database credentials in the credentials.py file.
+First, update the credentials in the credentials.py file.
 
 * Open the credentials.py file.
-* Locate the get_creds function and update it with your MySQL database password:
-
+* Locate the get_creds function and update it with your MySQL database password
+* Locate the get_admin_pw function and set your admin account password
+* Locate the get_staff_pw function and set your staff account password
 
 ```
 def get_creds():
     return "Enter Your MYSQL Password Here"
+
+def get_admin_pw():
+    return "Enter Your Admin Password Here"
+
+def get_staff_pw():
+    return "Enter Your Staff Password Here"
 ```
 
 ### 2. Create the Database and Tables
