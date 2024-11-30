@@ -9,11 +9,14 @@ Before you begin, ensure you have the following software installed on your machi
 * MySQL Workbench
 
 ### Packages
-pathlib
-pymysql.cursors
-re
-tkinter
-PIL
+* pathlib
+* pymysql.cursors
+* re
+* tkinter
+* PIL
+
+### Others
+The GUI uses Poppins Font Family
 
 ## Setup Instructions
 ### 1. Configure Database Credentials
@@ -45,13 +48,13 @@ create database csa;
 use csa;
 
 CREATE TABLE Customers (
-CustomerID INT PRIMARY KEY AUTO_INCREMENT,
-CustomerName VARCHAR(50),
-PhoneNumber VARCHAR(15),
-Concert VARCHAR(50),
-ConcertDate DATE,
-Section VARCHAR(50),
-cost float
+    CustomerID INT PRIMARY KEY AUTO_INCREMENT,
+    CustomerName VARCHAR(50),
+    PhoneNumber VARCHAR(15),
+    Concert VARCHAR(50),
+    ConcertDate DATE,
+    Section VARCHAR(50),
+    cost float
 );
 
 CREATE TABLE concerts (
@@ -63,21 +66,25 @@ CREATE TABLE concerts (
 );
 
 CREATE TABLE membership (
-memberID INT PRIMARY KEY AUTO_INCREMENT,
-memberName VARCHAR(50),
-memberPhoneNumber VARCHAR(15)
+    memberID INT PRIMARY KEY AUTO_INCREMENT,
+    memberName VARCHAR(50),
+    memberPhoneNumber VARCHAR(15)
 );
 ```
 * Run the script to create the csa database and its tables.
-## Usage
-Once the application is running, you can start using it to manage concerts, customers, tickets, and purchases.
+## Usage and Features
+Once the application is running, you can start using it to manage concerts and tickets.
+* Set up admin and staff accounts
 
-## Contributing
-If you'd like to contribute to this project, please fork the repository and create a pull request with your changes.
+### As admin:
+* Add and Remove concert
+* Upload Concert Poster
 
-## License
-This project is licensed under the MIT License. See the LICENSE file for more details.
+### As staff:
+* Make ticket purchase by selecting concert name, concert date, seat section, fill in customer name and phone number, and save receipt ticket
+* Register membership for customers that will get 10% discount for purchase
+* Search for past ticket reciepts
 
-If you encounter any issues or have any questions, feel free to open an issue in the repository.
+**If you encounter any issues or have any questions, feel free to open an issue in the repository.**
 
-Happy coding!
+**Happy coding!**
